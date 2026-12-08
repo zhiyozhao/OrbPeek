@@ -1,46 +1,262 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OrbPeek — Windows within reach. Room to focus.</title>
-<meta name="description" content="A different way to manage macOS windows. Keep chat, notes and music at any screen edge, ready when you hover. Multiple displays. Free and open source.">
-<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#f7f7f2">
-<meta property="og:title" content="OrbPeek — Windows within reach. Room to focus."><meta property="og:description" content="Keep windows at any screen edge. Hover to use them. macOS 14+, free and open source."><meta property="og:image" content="https://zhiyozhao.github.io/OrbPeek/assets/poster-en.png">
-<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="https://zhiyozhao.github.io/OrbPeek/en/"><link rel="alternate" hreflang="zh-CN" href="https://zhiyozhao.github.io/OrbPeek/"><link rel="stylesheet" href="../style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OrbPeek — Park windows at any screen edge | macOS window dock</title>
+  <meta name="description" content="OrbPeek is a free, open-source window dock for macOS. Park windows at any screen edge with a shortcut, then hover to reveal the real window. Multiple displays, macOS 14+.">
+  <meta name="theme-color" content="#f5f3ec">
+  <link rel="canonical" href="https://zhiyozhao.github.io/OrbPeek/en/">
+  <link rel="alternate" hreflang="en" href="https://zhiyozhao.github.io/OrbPeek/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://zhiyozhao.github.io/OrbPeek/">
+  <link rel="icon" href="../assets/icon.png">
+  <meta property="og:title" content="OrbPeek — Park windows at any screen edge">
+  <meta property="og:description" content="Dock with a shortcut. Hover to reveal the real window. Free and open source for macOS 14+.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zhiyozhao.github.io/OrbPeek/en/">
+  <meta property="og:image" content="https://zhiyozhao.github.io/OrbPeek/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../main.js" defer></script>
 </head>
 <body>
-<header class="top">
- <a href="https://github.com/zhiyozhao/OrbPeek" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
- <span class="lang"><a href="../" lang="zh-CN" hreflang="zh-CN" aria-label="切换到中文">中</a><span>/</span><b aria-current="page">EN</b></span>
-</header>
-<main>
- <section class="hero" aria-label="OrbPeek demo">
-  <h1 class="wordmark"><img src="../assets/icon.png" alt="" width="35" height="35">OrbPeek</h1>
-  <p class="lead">Windows within reach. Room to focus.</p>
-  <div class="demo-wrap"><video id="demo" autoplay muted loop playsinline preload="metadata" poster="../assets/poster-en.png" width="2880" height="1880" aria-label="An illustrated macOS desktop: hover over chat at the left, notes at the right, music at the top and terminal at the bottom. Each window appears instantly and hides when the pointer leaves."><source src="../assets/demo-en.mp4" type="video/mp4"><img src="../assets/poster-en.png" alt="A window at each screen edge, leaving the center for a document."></video><button class="pause" type="button" aria-label="Pause demo" aria-pressed="true">Ⅱ</button></div>
-  <a class="next" href="#install">Get OrbPeek <span aria-hidden="true">↓</span></a>
- </section>
- <div class="below">
-  <section class="intro">
-   <div class="eyebrow">A LITTLE ROOM TO FOCUS</div>
-   <div class="intro-top"><h2>Keep your windows.<br>Give your work room.</h2><p>Park the windows you don't need right now at the edge, leaving just a narrow preview. The center is for what you're doing.</p></div>
-   <div class="benefits">
-    <article><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="7" width="34" height="26" rx="4"/><path d="M10 7v26M30 7v26M3 13h34M3 27h34"/><rect x="13" y="16" width="14" height="8" rx="1"/></svg><h3>Four edges. Your arrangement.</h3><p>Chat on the left. Notes on the right. A spot for music and terminal, without keeping everything on your desk.</p></article>
-    <article><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 7h29a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H4zM9 7v27"/><path d="m16 16 14 10-7 1-3 7z" fill="var(--paper)"/></svg><h3>A hover away when you need it.</h3><p>Check a message or look something up. It's the actual window, ready to use. Move away and get back to your work.</p></article>
-    <article><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="5" width="23" height="20" rx="2"/><rect x="27" y="10" width="11" height="19" rx="2"/><path d="M9 31h10m-5-6v6m16 3h5m-2-5v5M3 10h21m4 14h9"/></svg><h3>Make room on every display.</h3><p>All four edges of every display work, including edges between screens. Windows stay in place while locked or asleep and wait for displays on resume; only their own display staying offline undocks and centers them, without docking again when it returns. Other displays can come and go. Choose “Bring Back All Windows” whenever needed.</p></article>
-   </div>
-  </section>
-  <section class="install" id="install">
-   <div class="install-heading"><h2>A little more desktop.</h2><p class="req">macOS 14 or later · Free · Open source</p></div>
-   <div class="methods">
-    <article class="method"><div class="method-label"><h3>Homebrew</h3><span class="badge">RECOMMENDED</span></div><ol><li>Open Terminal and run:<div class="command"><code>brew install --cask zhiyozhao/tap/orbpeek</code><button class="copy" type="button" data-copy="brew install --cask zhiyozhao/tap/orbpeek" aria-label="Copy Homebrew install command">Copy</button></div></li><li>Open <strong>OrbPeek</strong> from Applications. Its icon appears in the menu bar, with no Dock icon.</li><li>Set up window control and previews below.</li></ol><p class="after">Homebrew installations open directly, without the developer verification steps.<br>To update: <code>brew upgrade --cask orbpeek</code>, then reopen OrbPeek.</p></article>
-    <article class="method"><div class="method-label"><h3>Manual download</h3><span class="badge">DMG</span></div><ol><li>Download the latest <strong>OrbPeek-version.dmg</strong>.<br><a class="download" href="https://github.com/zhiyozhao/OrbPeek/releases/latest">Download DMG <span aria-hidden="true">↗</span></a></li><li>Open the DMG, drag <strong>OrbPeek</strong> to Applications, then open it from there.</li><li>If macOS can't verify the developer, allow it to open as described below, then set up permissions.</li></ol><details><summary>macOS can't verify the developer?</summary><p>OrbPeek is not yet notarized by Apple. Try opening it once, then go to System Settings → Privacy &amp; Security. Find the OrbPeek notice near the bottom, click Open Anyway, authenticate and confirm. On macOS 14 you can also Control-click OrbPeek in Finder, choose Open, then confirm again.</p></details></article>
-   </div>
-   <div class="permissions"><h3>Two permissions on first launch.</h3><p>Both installation methods use these settings, under System Settings → Privacy &amp; Security.</p><div class="permission-grid"><article class="permission"><h4>Accessibility<span>Required · Moves windows</span></h4><p>On first launch, click Open Settings and enable OrbPeek. If it isn't listed, click “+” to add it from Applications. It works immediately, with no restart. Without this permission, OrbPeek can't dock or reveal windows.</p><p class="path">Privacy &amp; Security → Accessibility → OrbPeek</p></article><article class="permission"><h4>Screen Recording<span>Optional · Shows previews</span></h4><p>Click the OrbPeek menu bar icon → Screen Recording — Click to Grant. Read the explanation, click Continue, then allow access when prompted. Without it, docking and hover still work, with the app's icon and name on the strip. If macOS asks you to quit and reopen, follow that prompt.</p><p class="path">Privacy &amp; Security → Screen Recording<br>Called “Screen &amp; System Audio Recording” on some versions</p></article></div></div>
-  </section>
-  <section class="start"><div><div class="eyebrow">MAKE IT YOUR SPACE</div><h2>Park it.<br>Come back when you need it.</h2></div><ol><li>Focus a window and press <span class="keys"><kbd data-default-modifiers>⌃⌘</kbd><kbd>← / → / ↑ / ↓</kbd></span> to park it at that edge.</li><li>Hover over its preview strip to reveal it. Move away to hide it.</li><li>Open the menu bar icon → Settings… to change shortcuts, strip width and opacity.</li></ol></section>
-  <div class="smallprint"><p>OrbPeek stays offline. No account or analytics. Screen Recording is only used for preview images, held in memory. No video or audio is recorded.</p><span>Made for macOS.</span></div>
- </div>
-</main>
-<script src="../main.js"></script>
-</body></html>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="#top" aria-label="OrbPeek home">
+        <img src="../assets/icon.png" width="34" height="34" alt="">
+        <span>OrbPeek</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#how">How it works</a>
+        <a href="#install">Install</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="language" href="../" lang="zh-CN" hreflang="zh-CN" aria-label="切换到中文">中文</a>
+        <a class="github-link" href="https://github.com/zhiyozhao/OrbPeek" aria-label="View OrbPeek on GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.4 11.4 0 0 0-3.6 22.2c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C16.9 4.3 18 4.6 18 4.6c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.4 11.4 0 0 0 12 .8Z"/></svg>
+        </a>
+        <a class="button button-small" href="https://github.com/zhiyozhao/OrbPeek/releases/latest">Download <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> MACOS WINDOW DOCK</p>
+        <h1>Park the windows.<br><span>Keep the focus.</span></h1>
+        <p class="hero-lead">Dock a window to any screen edge with a shortcut, leaving only a narrow preview. Hover to bring back the <strong>real window</strong>, ready to use. Move away and give the whole desktop back to your work.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/zhiyozhao/OrbPeek/releases/latest">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.7 12.6c0-2.8 2.3-4.1 2.4-4.2a5.1 5.1 0 0 0-4-2.2c-1.7-.2-3.4 1-4.2 1s-2.2-1-3.6-1a5.4 5.4 0 0 0-4.5 2.7c-1.9 3.3-.5 8.2 1.4 10.9.9 1.3 2 2.8 3.4 2.7s1.9-.9 3.6-.9 2.1.9 3.6.9 2.5-1.3 3.4-2.7a11.9 11.9 0 0 0 1.5-3.1 4.9 4.9 0 0 1-3-4.1ZM15 4.6A4.9 4.9 0 0 0 16.1 1a5 5 0 0 0-3.3 1.7 4.7 4.7 0 0 0-1.1 3.5A4.1 4.1 0 0 0 15 4.6Z"/></svg>
+            Download OrbPeek
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="text-link" href="#how">See how it works <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="compatibility">macOS 14+ <span>·</span> Free &amp; open source <span>·</span> MIT</p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="demo-toolbar">
+          <div class="demo-controls">
+            <span class="demo-label"><span aria-hidden="true">●</span> ANIMATED WALKTHROUGH</span>
+            <button class="playback-button" type="button" data-playback aria-label="Pause automatic demo" aria-pressed="true"><span data-playback-icon aria-hidden="true">Ⅱ</span><span data-playback-label>Pause</span></button>
+          </div>
+          <div class="demo-switch" role="group" aria-label="Change the window docking state">
+            <button type="button" data-demo-state="docked" aria-pressed="false">Docked</button>
+            <button type="button" data-demo-state="peeked" aria-pressed="true">On hover</button>
+          </div>
+        </div>
+        <div class="desktop" id="window-demo" data-state="peeked" data-pointer="strip" data-shortcut="false">
+          <div class="desktop-menu" aria-hidden="true"><span class="mini-orb"></span><b>OrbPeek</b><span>File</span><span>Edit</span><span class="desktop-clock">Mon 9:41</span></div>
+          <div class="wallpaper-orb orb-one" aria-hidden="true"></div>
+          <div class="wallpaper-orb orb-two" aria-hidden="true"></div>
+          <div class="work-window" aria-hidden="true">
+            <div class="window-titlebar"><i></i><i></i><i></i><span>Field notes — draft</span></div>
+            <div class="work-body">
+              <div class="work-sidebar"><small>WORKSPACE</small><b>▧ &nbsp; Field notes</b><span>▤ &nbsp; References</span><span>○ &nbsp; Archive</span></div>
+              <div class="work-document"><small>NOTES / TODAY</small><h3>Room for<br>one thing.</h3><p>A clear desk for the task<br>in front of you.</p><div class="document-lines"><i></i><i></i><i></i></div><div class="document-image"><span></span></div></div>
+            </div>
+          </div>
+          <div class="chat-window" aria-hidden="true">
+            <div class="window-titlebar"><i></i><i></i><i></i><span>Team chat</span></div>
+            <div class="chat-channel"><span class="avatar">D</span><div><b>Design team</b><small>4 members</small></div></div>
+            <div class="message message-left">The new layout is ready.<small>Take a look when you have a moment.</small></div>
+            <div class="message message-right">Looks good. One small note…</div>
+            <div class="message message-left short">Sure — I'll check it.</div>
+            <div class="reply">Reply… <span>➤</span></div>
+          </div>
+          <button class="edge-strip strip-left" type="button" data-peek-trigger aria-label="Hover or click the left preview strip to reveal the chat window"></button>
+          <div class="edge-strip strip-right" aria-hidden="true"></div>
+          <div class="edge-strip strip-top" aria-hidden="true"></div>
+          <div class="edge-strip strip-bottom" aria-hidden="true"></div>
+          <div class="demo-shortcut" aria-hidden="true"><kbd>⌃</kbd><kbd>⌘</kbd><kbd>←</kbd><span>Dock left</span></div>
+          <div class="demo-pointer" aria-hidden="true"><svg viewBox="0 0 28 34"><path d="m3 2 21 19-10 1-5 9Z"/></svg></div>
+          <div class="demo-hint" aria-hidden="true">Hover the strip. Use the real window.</div>
+        </div>
+        <p class="visual-caption">An illustrated interface with generic content—not a screen recording. Pause the walkthrough or hover the left preview strip yourself.</p>
+      </div>
+    </section>
+
+    <div class="shell fact-row" aria-label="Product highlights">
+      <div><span class="fact-icon" aria-hidden="true">↔</span><p><strong>All four edges</strong><small>Arrange windows your way</small></p></div>
+      <div><span class="fact-icon" aria-hidden="true">▣</span><p><strong>The real window</strong><small>Reply, copy and keep working</small></p></div>
+      <div><span class="fact-icon" aria-hidden="true">⌘</span><p><strong>Lives in the menu bar</strong><small>No extra Dock icon</small></p></div>
+    </div>
+
+    <section class="section shell" id="how">
+      <div class="section-heading">
+        <p class="eyebrow">01 / DOCK, DON'T MINIMIZE</p>
+        <h2>Keep useful windows close.<br>Keep them out of the way.</h2>
+        <p>No hunting through Mission Control or switching apps again and again. Each window has its own place at the edge, ready when you need it.</p>
+      </div>
+
+      <article class="workflow">
+        <div class="workflow-copy">
+          <span class="step-number">01</span>
+          <h3>A permanent place<br>for every useful window.</h3>
+          <p>Chat on the left. Notes on the right. Give music and a terminal their own edges too. One shortcut sends the focused window in that direction.</p>
+          <p class="workflow-note">Change the shortcut for each direction separately.</p>
+        </div>
+        <div class="edge-lab" aria-label="Control + Command and an arrow key docks a window at that edge">
+          <div class="edge-key key-top"><kbd>⌃</kbd><kbd>⌘</kbd><kbd>↑</kbd></div>
+          <div class="edge-key key-left"><kbd>⌃</kbd><kbd>⌘</kbd><kbd>←</kbd></div>
+          <div class="edge-screen"><div><span>Focused window</span><small>READY TO DOCK</small></div></div>
+          <div class="edge-key key-right"><kbd>⌃</kbd><kbd>⌘</kbd><kbd>→</kbd></div>
+          <div class="edge-key key-bottom"><kbd>⌃</kbd><kbd>⌘</kbd><kbd>↓</kbd></div>
+        </div>
+      </article>
+
+      <article class="workflow workflow-reverse">
+        <div class="workflow-copy">
+          <span class="step-number">02</span>
+          <h3>Recognize the window<br>before you reveal it.</h3>
+          <p>The narrow strip helps you recognize each window at a glance. Hover to bring back the real window, reply or copy something, then return to what you were doing.</p>
+          <ul class="check-list">
+            <li>Adjust strip width and opacity</li>
+            <li>Use the window even without a preview image</li>
+          </ul>
+        </div>
+        <div class="preview-lab" aria-hidden="true">
+          <div class="preview-window">
+            <div class="preview-window-top"><i></i><i></i><i></i><span>Notes</span></div>
+            <div class="preview-note"><small>MONDAY NOTES</small><b>A few things<br>worth keeping.</b><i></i><i></i><i></i><span class="note-highlight"></span></div>
+          </div>
+          <div class="anatomy-line"><span>Window preview</span><i></i></div>
+          <div class="preview-strip-large"></div>
+          <div class="width-label"><i></i><span>Adjustable width</span><i></i></div>
+          <div class="opacity-chip"><span></span> Adjustable opacity</div>
+        </div>
+      </article>
+    </section>
+
+    <section class="display-section">
+      <div class="shell display-grid">
+        <div class="display-copy">
+          <p class="eyebrow">02 / A PLACE ON EVERY DISPLAY</p>
+          <h2>Change screens.<br>Not your whole setup.</h2>
+          <p>Use all four edges of every display, including the edges between adjacent screens. Connecting or disconnecting another display won't rearrange your existing docks.</p>
+          <ul class="display-list">
+            <li><span>01</span><div><strong>Windows stay put after lock or sleep</strong><small>OrbPeek waits for your displays before resuming.</small></div></li>
+            <li><span>02</span><div><strong>Disconnect a display without losing the window</strong><small>Reconnecting keeps things as they are—no sudden jumps.</small></div></li>
+            <li><span>03</span><div><strong>Find every window from the menu bar</strong><small>“Bring Back All Windows” is always within reach.</small></div></li>
+          </ul>
+        </div>
+        <div class="monitor-lab" aria-hidden="true">
+          <div class="monitor monitor-left">
+            <div class="monitor-menu"></div>
+            <div class="monitor-doc"><small>RESEARCH</small><b></b><b></b><b></b><span></span></div>
+            <i class="monitor-strip left-inner"></i><i class="monitor-strip outer-left"></i><i class="monitor-strip monitor-top"></i>
+            <span class="monitor-name">DISPLAY 01</span>
+          </div>
+          <div class="monitor monitor-right">
+            <div class="monitor-menu"></div>
+            <div class="monitor-doc alt"><small>WRITE</small><b></b><b></b><b></b><span></span></div>
+            <i class="monitor-strip right-inner"></i><i class="monitor-strip outer-right"></i><i class="monitor-strip monitor-bottom"></i>
+            <span class="monitor-name">DISPLAY 02</span>
+          </div>
+          <div class="inner-edge-label">The edges between displays work too</div>
+          <div class="monitor-stand stand-left"></div><div class="monitor-stand stand-right"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section install-section" id="install">
+      <div class="shell">
+        <div class="section-heading install-heading">
+          <p class="eyebrow">03 / FROM DOWNLOAD TO FIRST DOCK</p>
+          <h2>Three steps to a clearer desktop.</h2>
+          <p>OrbPeek is free and open source. It requires macOS 14 or later.</p>
+        </div>
+        <div class="setup-grid">
+          <article class="setup-card">
+            <span class="setup-number">1</span>
+            <h3>Install OrbPeek</h3>
+            <p>Homebrew is the recommended option:</p>
+            <div class="command-box">
+              <code>brew install --cask zhiyozhao/tap/orbpeek</code>
+              <button type="button" class="copy-button" data-copy="brew install --cask zhiyozhao/tap/orbpeek" aria-label="Copy Homebrew install command">Copy</button>
+            </div>
+            <p class="install-alt">Or download the DMG and drag OrbPeek to Applications.</p>
+            <a class="inline-link" href="https://github.com/zhiyozhao/OrbPeek/releases/latest">Download the latest DMG <span aria-hidden="true">↗</span></a>
+            <details class="notarization-note">
+              <summary>macOS can't verify the developer?</summary>
+              <p>OrbPeek is not yet notarized by Apple. Try opening it once, then go to System Settings → Privacy &amp; Security, find the OrbPeek notice and click Open Anyway. On macOS 14, you can also Control-click the app, choose Open and confirm.</p>
+            </details>
+          </article>
+          <article class="setup-card">
+            <span class="setup-number">2</span>
+            <h3>Dock your first window</h3>
+            <ol class="quick-steps">
+              <li><span>Focus a window</span><small>Bring the window you want to the front.</small></li>
+              <li><span>Press <kbd>⌃</kbd><kbd>⌘</kbd> + an arrow key</span><small>The window docks at that edge.</small></li>
+              <li><span>Hover over the preview strip</span><small>The window appears. Move away to hide it.</small></li>
+            </ol>
+            <p class="setup-tip">Want it back on the desktop? Reveal and drag it toward the center, or undock it from the menu bar list.</p>
+          </article>
+        </div>
+
+        <div class="permission-heading"><h3>Two permissions before you start.</h3><p>Both are under System Settings → Privacy &amp; Security.</p></div>
+        <div class="permission-grid">
+          <article class="permission-card required">
+            <div class="permission-icon" aria-hidden="true">⌘</div>
+            <div><span class="permission-tag">REQUIRED</span><h4>Accessibility</h4><p>Moves, docks and reveals windows. Follow the first-launch prompt; no restart is needed. Without it, OrbPeek cannot dock or reveal windows.</p></div>
+          </article>
+          <article class="permission-card">
+            <div class="permission-icon" aria-hidden="true">▣</div>
+            <div><span class="permission-tag optional">OPTIONAL</span><h4>Screen Recording</h4><p>Only shows window previews. Docking and hover still work without it; strips simply show the app's icon and name.</p></div>
+          </article>
+        </div>
+        <div class="privacy-line"><span aria-hidden="true">●</span><strong>No account, usage analytics or window-content uploads.</strong> Screen Recording is only for previews—no video or audio recording.</div>
+      </div>
+    </section>
+
+    <section class="section faq-section shell" id="faq">
+      <div class="faq-heading"><p class="eyebrow">04 / FAQ</p><h2>A few more things<br>worth knowing.</h2><p>For more installation and usage instructions, see the <a href="https://github.com/zhiyozhao/OrbPeek/blob/main/README.en.md">README</a>.</p></div>
+      <div class="faq-list">
+        <details><summary>Can I use it without Screen Recording?<span aria-hidden="true">+</span></summary><p>Yes. Accessibility controls windows and is required. Screen Recording only supplies preview images. Without it, docking and hover still work, and strips show the app's icon and name.</p></details>
+        <details><summary>What if I can't find a window?<span aria-hidden="true">+</span></summary><p>Click the OrbPeek menu bar icon and choose “Bring Back All Windows.” Quitting OrbPeek normally also returns managed windows to a visible area.</p></details>
+        <details><summary>Does it support multiple displays?<span aria-hidden="true">+</span></summary><p>Yes. Use all four edges of each display, including edges between adjacent screens. If you disconnect a window's display, OrbPeek places it within the nearest display's visible area and preserves its original position and size where possible.</p></details>
+        <details><summary>How do I update?<span aria-hidden="true">+</span></summary><p>With Homebrew, run <code>brew upgrade --cask orbpeek</code>, then reopen OrbPeek. For a DMG installation, download the new version from Releases and replace the app.</p></details>
+        <details><summary>How do I uninstall?<span aria-hidden="true">+</span></summary><p>Quit OrbPeek first. With Homebrew, run <code>brew uninstall --cask --zap orbpeek</code>. For a DMG installation, move OrbPeek from Applications to the Trash. Manual cleanup paths are in the <a href="https://github.com/zhiyozhao/OrbPeek/blob/main/README.en.md#faq">README</a>.</p></details>
+      </div>
+    </section>
+
+    <section class="final-cta shell">
+      <div class="final-cta-inner">
+        <div><p class="eyebrow">A LITTLE ROOM TO FOCUS</p><h2>Windows within reach.<br>Desktop wide open.</h2></div>
+        <div class="final-action"><a class="button button-accent" href="https://github.com/zhiyozhao/OrbPeek/releases/latest">Download OrbPeek free <span aria-hidden="true">↗</span></a><p>macOS 14+ · Free &amp; open source · MIT</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <a class="brand footer-brand" href="#top"><img src="../assets/icon.png" width="30" height="30" alt=""><span>OrbPeek</span></a>
+    <nav aria-label="Footer navigation"><a href="https://github.com/zhiyozhao/OrbPeek">GitHub</a><a href="https://github.com/zhiyozhao/OrbPeek/releases">Releases</a><a href="https://github.com/zhiyozhao/OrbPeek/blob/main/CHANGELOG.md">Changelog</a><a href="https://github.com/zhiyozhao/OrbPeek/issues">Support</a><a href="https://github.com/zhiyozhao/OrbPeek/blob/main/LICENSE">MIT license</a></nav>
+    <a class="footer-language" href="../" lang="zh-CN">中文 <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>

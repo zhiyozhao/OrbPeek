@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">OrbPeek window docking overview</title>
+  <desc id="desc">An illustrated Mac desktop with a chat window revealed from the left, narrow preview strips on the other three edges, and a writing window in the center.</desc>
+  <defs>
+    <linearGradient id="wallpaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dfe9d5"/>
+      <stop offset=".52" stop-color="#f2e7d4"/>
+      <stop offset="1" stop-color="#d9e2ee"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#2a3028" flood-opacity=".18"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#2a3028" flood-opacity=".13"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="900" rx="34" fill="url(#wallpaper)"/>
+  <circle cx="1280" cy="88" r="250" fill="#fff4cf" opacity=".55"/>
+  <circle cx="130" cy="820" r="330" fill="#a9c2ad" opacity=".38"/>
+  <path d="M0 722C249 611 426 715 609 655C833 581 951 437 1177 501C1281 531 1367 591 1440 626V900H0Z" fill="#91a999" opacity=".23"/>
+  <rect x="0" y="0" width="1440" height="42" fill="#fff" opacity=".72"/>
+  <circle cx="29" cy="21" r="8" fill="#22251f"/>
+  <path d="M29 13a8 8 0 0 0 0 16Z" fill="#fff"/>
+  <text x="51" y="27" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="15" font-weight="650" fill="#252821">OrbPeek</text>
+  <text x="1270" y="27" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="14" fill="#454940">Mon 9:41</text>
+
+  <!-- Narrow window slices, flush with the usable screen edges. -->
+  <g opacity=".78">
+    <rect x="482" y="42" width="476" height="15" fill="#2d3430"/>
+    <text x="720" y="53" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="8" fill="#c5d1c4">Music · Now Playing</text>
+  </g>
+  <g opacity=".78">
+    <rect x="1425" y="188" width="15" height="434" fill="#fffdf7"/>
+    <rect x="1425" y="188" width="15" height="52" fill="#efe9df"/>
+    <rect x="1425" y="305" width="15" height="5" fill="#e4ded3"/>
+    <rect x="1425" y="347" width="15" height="5" fill="#e4ded3"/>
+    <rect x="1425" y="492" width="15" height="69" fill="#f1df9e"/>
+  </g>
+  <g opacity=".78">
+    <rect x="427" y="885" width="586" height="15" fill="#2d332f"/>
+    <circle cx="440" cy="892.5" r="2.5" fill="#f08367"/>
+    <circle cx="449" cy="892.5" r="2.5" fill="#e4bd5c"/>
+    <circle cx="458" cy="892.5" r="2.5" fill="#83aa78"/>
+    <text x="720" y="896" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="8" fill="#c3cdc4">Terminal — zsh</text>
+  </g>
+
+  <!-- Main work stays in the middle. -->
+  <g filter="url(#shadow)">
+    <rect x="375" y="160" width="865" height="564" rx="22" fill="#fbfaf5"/>
+    <rect x="375" y="160" width="865" height="58" rx="22" fill="#f2f1e9"/>
+    <path d="M375 196h865v22H375Z" fill="#f2f1e9"/>
+    <circle cx="405" cy="189" r="7" fill="#f08367"/>
+    <circle cx="429" cy="189" r="7" fill="#e4bd5c"/>
+    <circle cx="453" cy="189" r="7" fill="#83aa78"/>
+    <text x="713" y="195" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="16" font-weight="600" fill="#5b5f55">Field notes — draft</text>
+    <rect x="375" y="218" width="183" height="506" fill="#f4f3ec"/>
+    <text x="403" y="261" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#818678">WORKSPACE</text>
+    <rect x="393" y="283" width="147" height="42" rx="9" fill="#e2e6d7"/>
+    <circle cx="414" cy="304" r="5" fill="#738264"/>
+    <text x="430" y="310" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="15" fill="#34392f">Field notes</text>
+    <circle cx="414" cy="351" r="5" fill="#a6aa9e"/>
+    <text x="430" y="357" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="15" fill="#777c70">References</text>
+    <circle cx="414" cy="398" r="5" fill="#a6aa9e"/>
+    <text x="430" y="404" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="15" fill="#777c70">Archive</text>
+    <text x="601" y="281" font-family="Georgia,serif" font-size="41" font-weight="600" fill="#272c25">Room for one thing.</text>
+    <text x="603" y="325" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="17" fill="#74796e">A clear desk for the task in front of you.</text>
+    <rect x="603" y="364" width="482" height="10" rx="5" fill="#dedfd6"/>
+    <rect x="603" y="392" width="532" height="10" rx="5" fill="#dedfd6"/>
+    <rect x="603" y="420" width="414" height="10" rx="5" fill="#dedfd6"/>
+    <rect x="603" y="475" width="531" height="137" rx="14" fill="#e7ecdf"/>
+    <path d="M603 572c76-89 129-47 188-84 74-47 108-21 160 20 61 49 105 20 183-33v137H603Z" fill="#a5ba97"/>
+    <circle cx="1058" cy="510" r="31" fill="#f2bf73"/>
+    <text x="603" y="661" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="13" fill="#92978b">Edited just now</text>
+  </g>
+
+  <!-- Hovering the left strip reveals the real chat window. -->
+  <g filter="url(#shadow)">
+    <rect x="56" y="132" width="456" height="568" rx="22" fill="#fffaf5"/>
+    <rect x="56" y="132" width="456" height="62" rx="22" fill="#f6e5d9"/>
+    <path d="M56 172h456v22H56Z" fill="#f6e5d9"/>
+    <circle cx="86" cy="163" r="7" fill="#f08367"/>
+    <circle cx="110" cy="163" r="7" fill="#e4bd5c"/>
+    <circle cx="134" cy="163" r="7" fill="#83aa78"/>
+    <text x="217" y="170" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="17" font-weight="650" fill="#483c35">Team chat</text>
+    <rect x="76" y="214" width="416" height="58" rx="12" fill="#f4eee7"/>
+    <circle cx="106" cy="243" r="16" fill="#de8f71"/>
+    <text x="135" y="239" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="14" font-weight="650" fill="#4d453e">Design team</text>
+    <text x="135" y="258" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="12" fill="#93867a">4 members</text>
+    <rect x="94" y="302" width="296" height="66" rx="17" fill="#eee8df"/>
+    <text x="115" y="331" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="15" fill="#5a5149">The new layout is ready.</text>
+    <text x="115" y="352" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="13" fill="#9a8f84">Take a look when you have a moment.</text>
+    <rect x="166" y="390" width="306" height="67" rx="17" fill="#dce8c7"/>
+    <text x="187" y="419" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="15" fill="#3f4a35">Looks good. One small note…</text>
+    <text x="187" y="441" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="13" fill="#7a856e">Sent just now</text>
+    <rect x="94" y="479" width="258" height="57" rx="17" fill="#eee8df"/>
+    <text x="115" y="514" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="15" fill="#5a5149">Sure — I'll check it.</text>
+    <rect x="78" y="616" width="412" height="59" rx="15" fill="#f3eee8" stroke="#ded5cb"/>
+    <text x="100" y="652" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="15" fill="#a2968a">Reply…</text>
+    <circle cx="460" cy="645" r="18" fill="#252a23"/>
+    <path d="m453 645 13-7-4 14-3-5Z" fill="#d9ff73"/>
+  </g>
+  <g opacity=".78">
+    <rect x="0" y="132" width="15" height="568" fill="#fffaf5"/>
+    <rect x="0" y="132" width="15" height="62" fill="#f6e5d9"/>
+    <rect x="0" y="214" width="15" height="58" fill="#f4eee7"/>
+    <rect x="0" y="302" width="15" height="66" fill="#eee8df"/>
+    <rect x="0" y="390" width="15" height="67" fill="#dce8c7"/>
+    <rect x="0" y="616" width="15" height="59" fill="#f3eee8"/>
+  </g>
+
+  <!-- Dock shortcut. -->
+  <g filter="url(#softShadow)">
+    <rect x="1020" y="765" width="336" height="68" rx="20" fill="#20241f"/>
+    <text x="1047" y="807" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="15" fill="#c8cec1">Dock left</text>
+    <rect x="1155" y="780" width="49" height="38" rx="9" fill="#363c33"/>
+    <text x="1168" y="806" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="22" fill="#fff">⌃</text>
+    <rect x="1213" y="780" width="49" height="38" rx="9" fill="#363c33"/>
+    <text x="1226" y="806" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="22" fill="#fff">⌘</text>
+    <rect x="1271" y="780" width="59" height="38" rx="9" fill="#d9ff73"/>
+    <text x="1288" y="806" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="22" fill="#20241f">←</text>
+  </g>
+</svg>

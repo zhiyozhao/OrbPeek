@@ -1,34 +1,44 @@
 # OrbPeek 官网
 
-静态中英双语单页，没有构建步骤、统计或第三方脚本。中文是 `index.html`，英文是 `en/index.html`，共用 `style.css` 和 `main.js`（播放控制、复制安装命令）。推送到 main 且改动了 `site/` 时由 `.github/workflows/pages.yml` 发布到 GitHub Pages；本轮只做本地提交。
+静态中英双语单页，无构建步骤、第三方字体、统计或外部脚本。中文入口是 `index.html`，英文入口是 `en/index.html`，共用 `style.css` 与 `main.js`。
 
-本地预览：
+## 本地预览
 
 ```sh
 python3 -m http.server 4173 --bind 127.0.0.1 --directory site
 ```
 
-首屏占一整屏：名称、一句介绍、仿真桌面演示、安装锚点。顶栏只留 GitHub 和「中 / EN」，底部不重复。下面依次为三个使用收益、安装方法、两项权限、三步用法。支持深色、手机布局、暂停和减少动态效果。
+打开 `http://127.0.0.1:4173/` 与 `http://127.0.0.1:4173/en/`。
 
-## 演示素材
+## 页面与交互
 
-`Scripts/demo/scene.html` 用 HTML/CSS 绘制桌面和通用 app，没有真实屏幕截图、私人数据或真实 app 商标。1440×900 逻辑桌面，下方 40 px 为演示字幕；2x 输出 2880×1880，20 秒无声循环。左聊天 380×510、右笔记 420×500、上音乐 440×272、下终端 620×310，各一个；中央写作窗口 980×668。窗口都位于桌面可用区域，预览条取相应窗口边缘切片，15 px、50% 不透明度。
+- 首屏说明产品类别、核心动作、下载入口和 macOS 14+ 要求。
+- 首屏桌面是 HTML/CSS 绘制的通用界面示意，不是真实屏幕录制。10 秒循环演示依次展示快捷键贴边、预览条、悬停呼出和移开收起；窗口本身直接出现或隐藏，不使用产品没有的滑动动画。
+- 演示可暂停，也可用状态按钮和左侧预览条手动操作。离开视口、页面转入后台时停止播放；系统开启减少动态效果时默认暂停，并允许用户明确选择播放。
+- 正文依次介绍四边停靠、预览条、多显示器与恢复、安装、权限和 FAQ。
+- 安装命令支持一键复制；FAQ 使用原生 `details`；布局适配桌面与手机。
 
-每 5 秒演示一条边：鼠标过去、停留 150 ms、窗口直接出现、移入使用、移出窗口及 12 px 缓冲后直接收起。按 `ManagedWindow.peek()` / `dock(to:)` 和 `Config` 核对，不加入已移除的窗口滑动动画。桌面内容不变，首尾鼠标和窗口状态相同，可自然循环。
+## 图片素材
 
-重新生成（本机已安装 Node、Playwright 和 ffmpeg，不安装全局工具）：
+- `assets/icon.png`：应用图标。
+- `assets/overview.svg`：可编辑的 README 总览图源文件，全部内容均为自制通用界面。
+- `assets/overview.png`：由 SVG 通过 headless Chromium 导出的 1440×900 位图，供中英 README 使用。
+- `assets/og-image.png`：1200×630 社交分享图。
+
+更新 SVG 后，可在上面的本地服务运行时导出 PNG：
 
 ```sh
-node Scripts/demo/render.mjs
-node Scripts/demo/preview.mjs /absolute/path/to/preview
+playwright-cli -s=orbpeek-assets open http://127.0.0.1:4173/assets/overview.svg
+playwright-cli -s=orbpeek-assets resize 1440 900
+playwright-cli -s=orbpeek-assets screenshot --filename="$PWD/site/assets/overview.png"
+playwright-cli -s=orbpeek-assets close
 ```
 
-可用 `PLAYWRIGHT_CORE`、`CHROMIUM` 指定现有依赖。MP4 用于网站（自动播放、静音、循环、inline）；README 用同尺寸 GIF。海报用于加载和不可播放时。所有浏览器仅以 headless 运行，脚本退出时关闭；预览 HTTP 服务仅监听 127.0.0.1，`finally` 关闭。
+## 发布
 
-## 发布前置条件
+推送到 `main` 且改动 `site/` 时，由 `.github/workflows/pages.yml` 发布到 GitHub Pages。官网地址：
 
-用户已确认新默认快捷键为 **⌃⌘ + 方向键（Control + Command）**，四个用户页面已统一。演示源文件没有快捷键文字或按键叠层，MP4 / GIF / 海报无需因本次改键重新渲染；页面截图已重新生成。
+- https://zhiyozhao.github.io/OrbPeek/
+- https://zhiyozhao.github.io/OrbPeek/en/
 
-本轮仅更新文档，不改变 app 代码，也不覆盖用户自定义快捷键。发布时须与开发侧的 app 默认快捷键变更一起交付。
-
-权限说明由 `OrbPeekController`、中英 `Localizable.strings`、`SliceCapturer` / `SnapshotStrip` 和当前 Homebrew cask 的 postflight 核对。没有启动测试副本，以免弹出规则禁止的权限框；没有操作真实 OrbPeek 或窗口。
+本次重写只做本地提交，不执行 push。

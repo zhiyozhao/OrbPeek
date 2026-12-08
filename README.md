@@ -1,75 +1,111 @@
-<p align="right"><b>中</b> / <a href="README.en.md">EN</a></p>
+<p align="right"><b>中文</b> · <a href="README.en.md">English</a></p>
 
-<p align="center"><img src="site/assets/icon.png" width="112" height="112" alt="OrbPeek 图标"></p>
+<p align="center"><img src="site/assets/icon.png" width="88" height="88" alt="OrbPeek 图标"></p>
 <h1 align="center">OrbPeek</h1>
-<p align="center">窗口在手边，桌面有空间。</p>
-<p align="center"><a href="#安装">安装</a> · <a href="https://zhiyozhao.github.io/OrbPeek/">官网</a> · macOS 14+ · 免费开源</p>
+<p align="center"><strong>把窗口收进屏幕边缘，把桌面留给正在做的事。</strong></p>
+<p align="center">一款 macOS 菜单栏窗口停靠工具：快捷键贴边，悬停呼出真实窗口。</p>
+<p align="center">
+  <a href="https://github.com/zhiyozhao/OrbPeek/releases/latest">下载 DMG</a> ·
+  <a href="https://zhiyozhao.github.io/OrbPeek/">产品官网</a> ·
+  <a href="#安装">安装指南</a><br>
+  macOS 14+ · 免费开源 · MIT
+</p>
 
-<p align="center"><img src="site/assets/demo-zh.gif" width="960" alt="仿真 macOS 桌面：聊天贴左边，笔记贴右边，音乐贴上边，终端贴下边。鼠标移到预览条上，窗口直接出现；移开后收起。"></p>
+![OrbPeek 交互示意：一个聊天窗口从屏幕左侧呼出，其余窗口以窄预览条停靠在其他边缘；快捷键 Control + Command + 方向键用于贴边。](site/assets/overview.png)
 
-换一种方式管理 macOS 窗口。把暂时不用的窗口贴在屏幕边上，只留一条窄窄的预览。聊天、笔记和音乐都还在，中央留给正在做的事。
+聊天、笔记、音乐、终端——有些窗口需要一直在手边，却不必一直占着桌面。OrbPeek 让它们在屏幕边缘各就各位：平时只留下一条窄预览，鼠标移过去，原来的窗口立即回来，可以直接操作；移开后，桌面重新让给你的工作。
 
-- 四条边都能贴。常用窗口各有位置，不必一直占着桌面。
-- 需要时，鼠标移过去。看一眼消息，查一下资料，出来的就是能直接用的窗口。
-- 支持多显示器。每块屏幕都能在边上留好自己的常用窗口。
+## 它能做什么
 
-每块显示器的四条边都能贴，包括相邻屏幕之间的边，其他屏幕插拔不影响原来的贴边。锁屏、睡眠时保持原位，恢复后等待显示器就绪；只有窗口所属屏幕持续离线才取消贴边并居中，屏幕接回后不会自动贴回。需要时可从菜单选择「找回所有窗口」。
-
-预览条保留窗口最近一次可见时的画面，展开时更新，收起不等待截图；暂时无法截图时保留旧图，或显示应用图标和名称。
+- **贴到任意一边**：用 <kbd>⌃⌘</kbd> + <kbd>←</kbd> / <kbd>→</kbd> / <kbd>↑</kbd> / <kbd>↓</kbd>，把当前窗口停到对应边缘。
+- **悬停即可使用**：呼出的是真实窗口，不是只能看的缩略图；回复消息、复制内容后继续手头的工作。
+- **每块屏幕都适用**：每台显示器的四条边都能停靠，包括相邻显示器之间的边。
+- **按你的习惯调整**：四个方向的快捷键、预览条宽度与不透明度、开机自启动均可设置。
+- **窗口找得回来**：从菜单取消单个窗口的贴边；换屏或找不到窗口时，可以一键「找回所有窗口」。
 
 ## 安装
 
-需要 macOS 14 或更高版本。选一种安装方式，再设置权限。
+需要 **macOS 14 或更高版本**。
 
 ### Homebrew（推荐）
 
-1. 打开「终端」，运行：
+```sh
+brew install --cask zhiyozhao/tap/orbpeek
+```
 
-   ```sh
-   brew install --cask zhiyozhao/tap/orbpeek
-   ```
+安装后从「应用程序」或聚焦搜索打开 OrbPeek。它会出现在菜单栏，不显示 Dock 图标。
 
-2. 在「应用程序」或聚焦搜索里打开 OrbPeek。它的图标在菜单栏，没有 Dock 图标。Homebrew 安装后可直接打开，不需要处理开发者验证。
-3. 完成下面的「第一次打开：权限」。
+以后更新：
 
-以后更新：`brew upgrade --cask orbpeek`，更新后重新打开 OrbPeek。
+```sh
+brew upgrade --cask orbpeek
+```
 
-### 手动安装 DMG
+更新完成后重新打开 OrbPeek。
 
-1. 到 [Releases](https://github.com/zhiyozhao/OrbPeek/releases/latest) 下载最新的 `OrbPeek-版本号.dmg`。
+### DMG
+
+1. 从 [最新 Release](https://github.com/zhiyozhao/OrbPeek/releases/latest) 下载 `OrbPeek-版本号.dmg`。
 2. 打开 DMG，把 OrbPeek 拖进「应用程序」，再从那里打开。
-3. 若提示「无法验证开发者」，先允许打开：OrbPeek 尚未经过 Apple 公证。尝试打开一次后，进入「系统设置 → 隐私与安全性」，在页面底部找到 OrbPeek 的提示，点「仍要打开」，按系统提示验证并确认。macOS 14 也可以在「访达」中按住 Control 点 OrbPeek，选「打开」，再确认一次。
-4. 完成下面的权限设置。
+3. OrbPeek 尚未经过 Apple 公证。如果 macOS 提示无法验证开发者，请先尝试打开一次，再进入「系统设置 → 隐私与安全性」，找到 OrbPeek 的提示并点「仍要打开」。在 macOS 14 上，也可以按住 Control 点 OrbPeek，选择「打开」后确认。
 
-### 第一次打开：权限
+## 第一次使用
 
-两种安装方式都需要设置。两项权限用途不同：
+### 1. 设置权限
 
-| 权限 | 用来做什么 | 不开启会怎样 |
-|---|---|---|
-| 辅助功能（必需） | 移动和呼出窗口 | 无法使用贴边和呼出 |
-| 屏幕录制（可选） | 为预览条生成窗口画面 | 仍能贴边和呼出，预览条显示应用图标和名称 |
+| 权限 | 是否必需 | 用途 | 不开启时 |
+|---|---|---|---|
+| 辅助功能 | 必需 | 移动、停靠和呼出窗口 | 无法贴边和呼出窗口 |
+| 屏幕录制 | 可选 | 生成预览条里的窗口画面 | 仍可贴边和呼出，预览条显示应用图标与名称 |
 
-1. **辅助功能**：首次打开会提示，点「打开设置」，进入「系统设置 → 隐私与安全性 → 辅助功能」，开启 OrbPeek。如果列表中没有，点「+」添加「应用程序」中的 OrbPeek。授权后即可使用，不需要重启。
-2. **屏幕录制**：点菜单栏 OrbPeek 图标，选「屏幕录制 — 点击授权」，阅读说明后点「继续」，按系统提示允许。也可以稍后在「系统设置 → 隐私与安全性 → 屏幕录制」中开启；部分系统显示为「屏幕与系统音频录制」。若系统要求退出并重新打开，按提示操作。
+- **辅助功能**：首次打开时按提示进入「系统设置 → 隐私与安全性 → 辅助功能」，开启 OrbPeek。如果列表中没有，点「+」添加。授权后无需重启。
+- **屏幕录制**：点菜单栏 OrbPeek 图标 →「屏幕录制 — 点击授权」，阅读说明后按系统提示允许。部分系统将此设置称为「屏幕与系统音频录制」；如果系统要求退出并重开，请按提示操作。
 
-屏幕录制权限只用于预览图，不录像、不录音；图像只留在内存里。
+### 2. 贴边、呼出、放回桌面
 
-## 开始使用
+1. 选中一个窗口，按 <kbd>⌃⌘</kbd> + 方向键，把它贴到对应的屏幕边缘。
+2. 把鼠标移到窄预览条上，窗口就会出现；移开后收起。
+3. 想把窗口留在桌面：呼出后向屏幕中间拖开，或点菜单栏 OrbPeek 图标，在窗口列表中点它的名字。
 
-1. 选中一个窗口，按 <kbd>⌃⌘</kbd>（Control + Command）+ <kbd>←</kbd> / <kbd>→</kbd> / <kbd>↑</kbd> / <kbd>↓</kbd>，把它贴到对应的边。
-2. 鼠标移到预览条上，窗口就出现；移开，窗口就收起。
-3. 点菜单栏图标 →「设置…」，可以修改四个方向的快捷键、预览条宽度和不透明度，也可以设置开机自启动。
+点菜单栏图标 →「设置…」可以修改快捷键和预览条外观。
 
-想把窗口留在桌面上，呼出后往屏幕中间拖开，或在菜单栏列表里点它的名字即可。
+## 多显示器与找回窗口
+
+- 插拔或重排其他显示器时，已有窗口仍留在原来的屏幕和边缘。
+- 锁屏或睡眠后，OrbPeek 会等显示器准备好再恢复使用。
+- 拔掉窗口所在的显示器后，窗口会放进最近一块显示器的可见区域，尽量保持原来的位置和大小；重新接回后不会自动贴回。
+- 找不到窗口时，点菜单栏 OrbPeek 图标 →「找回所有窗口」。正常退出 OrbPeek，也会把贴边窗口放回可见区域。
+
+## 隐私
+
+OrbPeek 不需要账号，不收集使用统计，也不上传窗口内容。屏幕录制权限只用于显示预览，不录像、不录音。
 
 ## 常见问题
 
-**窗口找不到了？** 在 OrbPeek 菜单中点「找回所有窗口」，把贴边窗口和因换屏取消贴边的窗口放回桌面。意外退出后重新打开也会尝试恢复遗留窗口；正常退出后两分钟内重开，可恢复未被移动的贴边窗口。
+<details>
+<summary><strong>预览条没有窗口画面，是坏了吗？</strong></summary>
+<p>不一定。请检查是否开启「屏幕录制」权限。不开启也能正常贴边和呼出，只是预览条只显示应用图标与名称。</p>
+</details>
 
-**需要账号或网络吗？** 不需要。没有账号、统计或上传。
+<details>
+<summary><strong>窗口不见了，怎么找回来？</strong></summary>
+<p>点菜单栏 OrbPeek 图标 →「找回所有窗口」。正常退出 OrbPeek 时，它也会把管理的窗口放回可见区域。</p>
+</details>
 
-**怎么卸载？** 先退出 OrbPeek，再运行 `brew uninstall --cask --zap orbpeek`；手动安装的版本先退出，再把「应用程序」中的 OrbPeek 移到废纸篓。如需清理设置和运行记录，删除 `~/Library/Preferences/com.orbpeek.OrbPeek.plist`、`~/Library/Application Support/OrbPeek/`、`~/Library/Logs/orbpeek.log`，以及旧版可能留下的 `~/.config/orbpeek/`。
+<details>
+<summary><strong>如何卸载？</strong></summary>
+<p>先退出 OrbPeek。Homebrew 安装可运行 <code>brew uninstall --cask --zap orbpeek</code>；DMG 安装则将「应用程序」中的 OrbPeek 移到废纸篓。</p>
+<p>如需手动清理设置和运行记录，可删除 <code>~/Library/Preferences/com.orbpeek.OrbPeek.plist</code>、<code>~/Library/Application Support/OrbPeek/</code>、<code>~/Library/Logs/orbpeek.log</code>，以及旧版可能留下的 <code>~/.config/orbpeek/</code>。</p>
+</details>
+
+## 文档与参与
+
+- [更新记录](CHANGELOG.md)
+- [开发与模块说明](docs/DEVELOPMENT.md)
+- [构建环境与贡献命令](SETUP.md)
+- [报告问题或提出建议](https://github.com/zhiyozhao/OrbPeek/issues)
+
+欢迎反馈问题或提交改进。构建与测试说明见上面的开发文档。
 
 ## 许可
 
